@@ -6,9 +6,9 @@ function prepare() {
 }
 
 function copy() {
-	fs.copyFileSync('scr/client/index.html', 'build/index.html');
-	fs.copyFileSync('scr/client/main.js', 'build/main.js');
-	fs.copyFileSync('scr/client/style.css', 'build/style.css');
+	fs.copyFileSync('src/client/index.html', 'build/index.html');
+	fs.copyFileSync('src/client/main.js', 'build/main.js');
+	fs.copyFileSync('src/client/style.css', 'build/style.css');
 }
 
 prepare(); 
