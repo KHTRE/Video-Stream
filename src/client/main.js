@@ -15,6 +15,7 @@ let media, playFlag = false;
 const play = async () => {
   try {
     // Если клиент зашел со смартфона, включаем основную камеру
+    console.log(navigator.userAgent);
     let c = /Android|iPhone/i.test(navigator.userAgent) 
       ? {video:{facingMode:{exact:"environment"}}, audio:true} 
       : {video:true, audio:true};
@@ -27,7 +28,8 @@ const play = async () => {
     // Пишем видеопоток на сервер каждые recTime секунд
     media = new MediaRecorder(stream);
     media.ondataavailable = d => {
-      fetch("https://khtre.42web.io/api.php", {
+      fetch("/api.php", {
+      // fetch("https://khtre.42web.io/api.php", { // Если фронт отдельно
         method: "POST",
         headers: {"Content-Type": "video/webm", "X-PWD": pwd},
         body: d.data

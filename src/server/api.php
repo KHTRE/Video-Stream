@@ -1,5 +1,6 @@
 <?php
-$pwdTrue = "abcde";
+// В URL с которой идет обращение должен быть этот пароль
+$pwdTrue = "PASSword";
 $pwd     = $_SERVER["HTTP_X_PWD"];
 if ($pwdTrue !== $pwd) exit;
 
