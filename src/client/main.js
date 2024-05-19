@@ -55,3 +55,21 @@ const go = () => {
   }
   playFlag = !playFlag;
 }
+
+function concatVideos() {
+  fetch("/concat.php")
+      .then(response => {
+          if (!response.ok) {
+              throw new Error('Failed to concatenate videos');
+          }
+          return response.text();
+      })
+      .then(result => {
+          console.log(result); // Output any results or errors
+          alert('Video concatenation completed successfully');
+      })
+      .catch(error => {
+          console.error(error);
+          alert('Failed to concatenate videos');
+      });
+}

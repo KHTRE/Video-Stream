@@ -9,3 +9,7 @@ html {
     display: inline-block; width: 2em; margin-left: -1em;
     position: absolute; bottom: 20px; left: 50%; background: none;
     outline: none; border: none; font-size: 30px;  text-align: center;}
+ .button1 {
+    display: block; width: 2em; margin-left: -1em;
+    position: absolute; bottom: 20px; left: 70%; background-color: white;
+    }
